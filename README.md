@@ -6,4 +6,4 @@ This sample shows how to build, deploy, test, and develop an ASP.NET application
 
 Okteto builds its application and development images from the `Dockerfile`, deploys it with `kubectl`, runs its unit tests in the cluster, and replaces it with a Development Container that has hot reload and a debugger.
 
-Follow the [Okteto with ASP.NET](https://www.okteto.com/docs/development/containers/aspnetcore/) guide.
+Follow the [Okteto with ASP.NET](https://www.okteto.com/docs/application-environments/develop/aspnetcore/) guide.
