@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:10.0.404-noble AS dev
+FROM mcr.microsoft.com/dotnet/sdk:10.0.405-noble AS dev
 
 RUN curl -sSL https://aka.ms/getvsdbgsh | bash /dev/stdin -v 18.7.10521.2 -l /usr/local/bin/vsdbg
 
@@ -14,7 +14,7 @@ RUN --mount=type=cache,target=/root/.nuget/packages \
     dotnet build && \
     dotnet publish -c Release -o /app
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0.15-noble-chiseled AS prod
+FROM mcr.microsoft.com/dotnet/aspnet:10.0.16-noble-chiseled AS prod
 
 WORKDIR /app
 COPY --from=dev /app .
